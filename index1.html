@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trình Tạo Prompt AI - 10 Mẫu Chuyên Nghiệp</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <div class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold text-center mb-2">🤖 Trình Tạo Prompt AI</h1>
+            <p class="text-center text-blue-100 text-lg">10 mẫu prompt chuyên nghiệp cho giáo dục và nghiên cứu</p>
+        </div>
+    </div>
+
+    <div class="container mx-auto px-4 py-8">
+        <!-- Prompt Selection Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-blue-500" onclick="selectPrompt(1)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">📚</span>
+                    <h3 class="font-semibold text-gray-800">Prompt 80/20 - Học nhanh</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Tạo bản tóm tắt 80/20 giúp học sinh nắm vững kiến thức nhanh chóng</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-green-500" onclick="selectPrompt(2)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">✍️</span>
+                    <h3 class="font-semibold text-gray-800">Feedback viết</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Sửa và cải thiện đoạn văn theo 5 tiêu chí chuyên nghiệp</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-purple-500" onclick="selectPrompt(3)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">🔬</span>
+                    <h3 class="font-semibold text-gray-800">Trợ lý nghiên cứu</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Sinh outline IMRaD cho báo cáo học thuật với tham chiếu APA</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-orange-500" onclick="selectPrompt(4)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">📅</span>
+                    <h3 class="font-semibold text-gray-800">Lộ trình 30 ngày</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Thiết kế kế hoạch học 30 ngày cho bất kỳ kỹ năng nào</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-red-500" onclick="selectPrompt(5)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">❓</span>
+                    <h3 class="font-semibold text-gray-800">Quiz kiểm tra</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Tạo quiz thích nghi 3 tầng độ khó với giải thích chi tiết</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-indigo-500" onclick="selectPrompt(6)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">⚙️</span>
+                    <h3 class="font-semibold text-gray-800">Meta - sinh prompt</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Tạo 10 prompt theo framework R-T-C-O với rubric đánh giá</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-teal-500" onclick="selectPrompt(7)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">🎯</span>
+                    <h3 class="font-semibold text-gray-800">Hướng dẫn ChatGPT</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Guide cho người mới bắt đầu sử dụng ChatGPT hiệu quả</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-pink-500" onclick="selectPrompt(8)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">🧠</span>
+                    <h3 class="font-semibold text-gray-800">Giải thích phức tạp</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Giải thích chủ đề phức tạp ở 3 tầng độ khó khác nhau</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-yellow-500" onclick="selectPrompt(9)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">💡</span>
+                    <h3 class="font-semibold text-gray-800">Sinh ý tưởng</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Tạo 20 ý tưởng và lọc bằng PICK chart để chọn top 5</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md p-6 card-hover cursor-pointer border-l-4 border-gray-500" onclick="selectPrompt(10)">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl mr-3">📄</span>
+                    <h3 class="font-semibold text-gray-800">Tóm tắt tài liệu</h3>
+                </div>
+                <p class="text-gray-600 text-sm">Tóm tắt tài liệu dài theo framework SCQA với insights</p>
+            </div>
+        </div>
+
+        <!-- Form Container -->
+        <div id="formContainer" class="bg-white rounded-xl shadow-lg p-8 hidden">
+            <div class="flex justify-between items-center mb-6">
+                <h2 id="formTitle" class="text-2xl font-bold text-gray-800"></h2>
+                <button onclick="closeForm()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            
+            <form id="promptForm" class="space-y-6">
+                <div id="formFields"></div>
+                
+                <div class="flex gap-4">
+                    <button type="button" onclick="generatePrompt()" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-200">
+                        🚀 Tạo Prompt
+                    </button>
+                    <button type="button" onclick="clearForm()" class="px-6 py-3 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition duration-200">
+                        🔄 Xóa
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Generated Prompt Display -->
+        <div id="resultContainer" class="bg-white rounded-xl shadow-lg p-8 hidden mt-8">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800">📝 Prompt đã tạo</h3>
+                <div class="flex gap-2 flex-wrap">
+                    <button onclick="copyPrompt()" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg transition duration-200">
+                        📋 Copy
+                    </button>
+                    <button onclick="openChatGPT()" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg transition duration-200">
+                        🤖 ChatGPT
+                    </button>
+                    <button onclick="openClaude()" class="bg-orange-600 hover:bg-orange-700 text-white px-4 py-2 rounded-lg transition duration-200">
+                        🧠 Claude
+                    </button>
+                    <button onclick="openGemini()" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition duration-200">
+                        ✨ Gemini
+                    </button>
+                </div>
+            </div>
+            
+            <div id="generatedPrompt" class="bg-gray-50 p-6 rounded-lg border-l-4 border-blue-500 font-mono text-sm whitespace-pre-wrap"></div>
+            
+            <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                <p class="text-blue-800 text-sm">
+                    💡 <strong>Mẹo:</strong> Copy prompt và dán vào ChatGPT, Claude, hoặc bất kỳ AI nào bạn muốn sử dụng!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const promptTemplates = {
+            1: {
+                title: "📚 Prompt 80/20 - Học nhanh",
+                fields: [
+                    { name: "chu_de", label: "Chủ đề", type: "text", placeholder: "VD: Hàm số bậc hai" },
+                    { name: "thoi_luong", label: "Thời lượng", type: "text", placeholder: "VD: 2 tuần" },
+                    { name: "chuan", label: "Chuẩn đầu ra", type: "text", placeholder: "VD: Chương trình GDPT 2018" }
+                ],
+                template: `Vai trò: Chuyên gia sư phạm Toán THPT (CTST).
+Mục tiêu: Tạo bản 80/20 giúp HS lớp 12 nắm vững {chu_de} trong {thoi_luong}.
+Ngữ cảnh: Chuẩn đầu ra {chuan}.
+Ràng buộc: Ví dụ đời sống Việt Nam; ký hiệu LaTeX; ≤700 từ.
+Đầu ra: 10–12 ý lõi; 5 sai lầm phổ biến; 8 bài tập (4 TNKQ, 2 Đ/S, 1 điền kết quả, 1 tự luận) + đáp án; thẻ từ vựng song ngữ key terms.
+Kiểm định: Checklist 5 tiêu chí (đúng chuẩn, dễ hiểu, đủ ví dụ, có luyện tập, có mở rộng).`
+            },
+            2: {
+                title: "✍️ Prompt Feedback viết",
+                fields: [
+                    { name: "van_ban", label: "Văn bản cần sửa", type: "textarea", placeholder: "Dán đoạn văn bạn muốn cải thiện..." }
+                ],
+                template: `Nhiệm vụ: Sửa đoạn văn sau theo 5 tiêu chí: mạch lạc, lập luận, giọng điệu, ngữ pháp, hành động.
+
+Văn bản gốc:
+{van_ban}
+
+Đầu ra: Hai phiên bản (A giữ giọng tác giả, B tối giản) + bảng so sánh thay đổi.`
+            },
+            3: {
+                title: "🔬 Prompt Trợ lý nghiên cứu",
+                fields: [
+                    { name: "chu_de", label: "Chủ đề nghiên cứu", type: "text", placeholder: "VD: Tác động của AI đến giáo dục" }
+                ],
+                template: `Vai trò: Trợ lý nghiên cứu học thuật.
+Nhiệm vụ: Sinh outline IMRaD cho báo cáo về {chu_de}, kèm 2 nguồn tham chiếu/1 mục (APA), đánh giá mức bằng chứng, thêm checklist bias (confounding, selection).`
+            },
+            4: {
+                title: "📅 Prompt Lộ trình 30 ngày học kỹ năng",
+                fields: [
+                    { name: "ky_nang", label: "Kỹ năng muốn học", type: "text", placeholder: "VD: Lập trình Python" }
+                ],
+                template: `Vai trò: Coach luyện thi/kỹ năng.
+Nhiệm vụ: Thiết kế plan 30 ngày cho kỹ năng {ky_nang}.
+Đầu ra: Bảng CSV \`day,goal,concept,drill,quiz_link,metric\`.
+Quy trình: Spaced repetition (1-3-7-14); mỗi tuần mini test 20 câu.
+Tiêu chuẩn: ≥80% đúng ở 3 test liên tiếp.`
+            },
+            5: {
+                title: "❓ Prompt Quiz kiểm tra & củng cố",
+                fields: [
+                    { name: "chu_de", label: "Chủ đề quiz", type: "text", placeholder: "VD: Đạo hàm hàm số" }
+                ],
+                template: `Nhiệm vụ: Sinh quiz thích nghi 3 tầng (nhận biết→vận dụng→vận dụng cao) cho chủ đề {chu_de}.
+Đầu ra: Mỗi câu kèm đáp án, giải thích, tài liệu đọc thêm.
+Điều kiện: Dừng khi đúng 2 câu liên tiếp/tầng.`
+            },
+            6: {
+                title: "⚙️ Prompt Meta – sinh prompt",
+                fields: [
+                    { name: "nghe_nghiep", label: "Nghề nghiệp", type: "text", placeholder: "VD: Giáo viên Toán" },
+                    { name: "chu_de", label: "Chủ đề", type: "text", placeholder: "VD: Dạy hình học không gian" }
+                ],
+                template: `Vai trò: Kỹ sư Prompt giáo dục.
+Nhiệm vụ: Sinh 10 prompt theo R-T-C-O cho {nghe_nghiep} và {chu_de}.
+Đầu ra: Markdown + JSON rubric 0–5 cho từng prompt (rõ ràng, đủ dữ liệu, đo được, tái lập).`
+            },
+            7: {
+                title: "🎯 Prompt Hướng dẫn người mới dùng ChatGPT",
+                fields: [],
+                template: `Nhiệm vụ: Viết guide ≤400 từ, cho người mới bắt đầu dùng ChatGPT.
+Đầu ra: 3 cặp Bad vs Good prompt; 5 lỗi hay gặp; checklist 5 bước trước khi gửi.`
+            },
+            8: {
+                title: "🧠 Prompt Giải thích chủ đề phức tạp",
+                fields: [
+                    { name: "chu_de", label: "Chủ đề cần giải thích", type: "text", placeholder: "VD: Cơ học lượng tử" }
+                ],
+                template: `Nhiệm vụ: Giải thích {chu_de} ở 3 tầng: 
+- HS lớp 10 (ví dụ đời sống), 
+- SV (công thức), 
+- GV (chứng minh ngắn).
+Đầu ra: sơ đồ bước-theo-bước + 3 hiểu lầm phổ biến.`
+            },
+            9: {
+                title: "💡 Prompt Sinh ý tưởng mới liên tục",
+                fields: [
+                    { name: "muc_tieu", label: "Mục tiêu", type: "text", placeholder: "VD: Tăng sự tham gia của học sinh trong lớp" }
+                ],
+                template: `Nhiệm vụ: Sinh 20 ý tưởng để đạt {muc_tieu}.
+Đầu ra: Lọc bằng PICK chart (Possible/Implement/Challenge/Kill), điểm tác động & nỗ lực 1–5. Trả ra top-5 + kế hoạch 48h đầu.`
+            },
+            10: {
+                title: "📄 Prompt Tóm tắt tài liệu dài",
+                fields: [
+                    { name: "tai_lieu", label: "Tài liệu", type: "textarea", placeholder: "Dán nội dung tài liệu hoặc mô tả tài liệu..." }
+                ],
+                template: `Nhiệm vụ: Tóm tắt tài liệu sau theo SCQA.
+
+Tài liệu:
+{tai_lieu}
+
+Đầu ra: 5 Key Insights + 3 Action items; trích dẫn số trang/đoạn; nêu điều chưa rõ + câu hỏi đào sâu.
+Định dạng: Markdown + JSON {"insights":[...], "actions":[...]}.`
+            }
+        };
+
+        let currentPrompt = null;
+        let generatedPromptText = '';
+
+        function selectPrompt(id) {
+            currentPrompt = promptTemplates[id];
+            document.getElementById('formTitle').textContent = currentPrompt.title;
+            
+            const formFields = document.getElementById('formFields');
+            formFields.innerHTML = '';
+            
+            currentPrompt.fields.forEach(field => {
+                const fieldDiv = document.createElement('div');
+                fieldDiv.className = 'space-y-2';
+                
+                if (field.type === 'textarea') {
+                    fieldDiv.innerHTML = `
+                        <label class="block text-sm font-medium text-gray-700">${field.label}</label>
+                        <textarea name="${field.name}" placeholder="${field.placeholder}" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-vertical" 
+                                rows="4"></textarea>
+                    `;
+                } else {
+                    fieldDiv.innerHTML = `
+                        <label class="block text-sm font-medium text-gray-700">${field.label}</label>
+                        <input type="${field.type}" name="${field.name}" placeholder="${field.placeholder}" 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    `;
+                }
+                
+                formFields.appendChild(fieldDiv);
+            });
+            
+            document.getElementById('formContainer').classList.remove('hidden');
+            document.getElementById('resultContainer').classList.add('hidden');
+            document.getElementById('formContainer').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function closeForm() {
+            document.getElementById('formContainer').classList.add('hidden');
+            document.getElementById('resultContainer').classList.add('hidden');
+        }
+
+        function clearForm() {
+            document.getElementById('promptForm').reset();
+        }
+
+        function generatePrompt() {
+            if (!currentPrompt) return;
+            
+            let prompt = currentPrompt.template;
+            const formData = new FormData(document.getElementById('promptForm'));
+            
+            // Replace placeholders with form values
+            currentPrompt.fields.forEach(field => {
+                const value = formData.get(field.name) || `[${field.label}]`;
+                prompt = prompt.replace(new RegExp(`{${field.name}}`, 'g'), value);
+            });
+            
+            generatedPromptText = prompt;
+            document.getElementById('generatedPrompt').textContent = prompt;
+            document.getElementById('resultContainer').classList.remove('hidden');
+            document.getElementById('resultContainer').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function copyPrompt() {
+            navigator.clipboard.writeText(generatedPromptText).then(() => {
+                const button = event.target;
+                const originalText = button.textContent;
+                button.textContent = '✅ Đã copy!';
+                button.classList.remove('bg-green-600', 'hover:bg-green-700');
+                button.classList.add('bg-green-700');
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.classList.remove('bg-green-700');
+                    button.classList.add('bg-green-600', 'hover:bg-green-700');
+                }, 2000);
+            });
+        }
+
+        function openAIWithPrompt(url, aiName, buttonColors) {
+            // Copy prompt to clipboard first
+            navigator.clipboard.writeText(generatedPromptText).then(() => {
+                // Open AI in new tab
+                window.open(url, '_blank');
+                
+                // Show notification
+                const button = event.target;
+                const originalText = button.textContent;
+                button.textContent = `✅ Đã copy! Mở ${aiName}...`;
+                button.classList.remove(buttonColors.normal, buttonColors.hover);
+                button.classList.add(buttonColors.active);
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.classList.remove(buttonColors.active);
+                    button.classList.add(buttonColors.normal, buttonColors.hover);
+                }, 3000);
+            }).catch(() => {
+                // Fallback if clipboard fails
+                window.open(url, '_blank');
+                alert(`Không thể copy tự động. Vui lòng copy prompt thủ công và dán vào ${aiName}.`);
+            });
+        }
+
+        function openChatGPT() {
+            openAIWithPrompt('https://chat.openai.com/', 'ChatGPT', {
+                normal: 'bg-purple-600',
+                hover: 'hover:bg-purple-700',
+                active: 'bg-purple-700'
+            });
+        }
+
+        function openClaude() {
+            openAIWithPrompt('https://claude.ai/', 'Claude', {
+                normal: 'bg-orange-600',
+                hover: 'hover:bg-orange-700',
+                active: 'bg-orange-700'
+            });
+        }
+
+        function openGemini() {
+            openAIWithPrompt('https://gemini.google.com/', 'Gemini', {
+                normal: 'bg-blue-600',
+                hover: 'hover:bg-blue-700',
+                active: 'bg-blue-700'
+            });
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9762a979c2dfd437',t:'MTc1NjM3MjA4NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
